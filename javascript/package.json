@@ -2,6 +2,6 @@
   "name": "partner-api-examples",
   "version": "1.0.0",
   "dependencies": {
-    "moment": "^2.29.1"
+    "moment": "^2.31.0"
   }
 }
